@@ -6,7 +6,7 @@
 - [Insertion Sorting Algorithm](#2-Insertion-Sorting-Algorithm)
 - [Merge Sorting Algorithm](#3-Merge-Sorting-Algorithm)
 - [Selection Sorting Algorithm](#4-Selection-Sorting-Algorithm)
-- [Generator](#5-Generator-란?)
+- [Generator](#5-Generator-란)
 
 ## 1. Bubble Sorting Algorithm
 
@@ -157,4 +157,4 @@ const arr = [13, 5, 11, 7, 23, 15];
 console.log(solution(arr));
 ```
 
-## 5. Generator 란?
+## 5. Generator 란
